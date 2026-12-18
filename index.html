@@ -75,6 +75,24 @@ h1{font-size:clamp(34px,3.9vw,56px);margin-bottom:26px}
 .hi img{max-height:600px;object-fit:contain}
 @media(max-width:860px){.bar{grid-template-columns:auto 1fr}.navc{display:none}.hg{min-height:0;grid-template-columns:1fr}.hg>div:first-child{max-width:none}}
 @media(max-width:520px){.logo{width:48px;height:48px}.brand{gap:12px}.wm{padding-left:12px}.wm b{font-size:17px;letter-spacing:.2em}.wm i{font-size:11px;letter-spacing:.3em}.bar{padding:16px 20px}nav a.nbtn{padding:8px 12px;font-size:13.5px}}
+
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.side{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px 28px 26px}
+.side.pt{border-color:color-mix(in srgb,var(--or) 55%,var(--line))}
+.sl{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--btn)}
+.side h3{margin:0 0 16px;font-weight:500;font-size:clamp(20px,2.2vw,24px);line-height:1.25}
+.side ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.side li{position:relative;padding-left:26px;color:var(--mut)}
+.side li::before{content:'';position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;border:2px solid var(--or)}
+.cyc{margin:22px 0 0;padding:24px 28px;border-radius:18px;background:var(--ch);color:#F2F2F2}
+.cyt{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--or)}
+.cyc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:c}
+.cyc li{position:relative;display:grid;gap:4px;counter-increment:c;padding-left:44px}
+.cyc li::before{content:counter(c);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--or);display:grid;place-items:center;font-weight:600;font-size:14px;color:var(--or)}
+.cyc li:not(:last-child)::after{content:'→';position:absolute;right:-24px;top:4px;color:var(--or);font-size:18px}
+.cyc b{font-weight:600}.cyc span{color:#B0B0B0;font-size:15px;line-height:1.5}
+.tlt{margin:40px 0 14px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+@media(max-width:860px){.sides{grid-template-columns:1fr}.cyc ol{grid-template-columns:1fr;gap:18px}.cyc li:not(:last-child)::after{content:'↓';right:auto;left:9px;top:auto;bottom:-20px}}
 </style>
 </head>
 <body>
@@ -98,7 +116,24 @@ h1{font-size:clamp(34px,3.9vw,56px);margin-bottom:26px}
 <section id="proposta" style="padding-top:0"><div class="wrap">
 <p class="kick">Proposta</p>
 <h2>Medicina Esportiva como base da saúde.</h2>
-<p class="sub"><b>Vida é movimento.</b> Levamos métricas de vitalidade e performance do alto rendimento para o cuidado integral 360° de qualquer pessoa, em uma linha do tempo única, compartilhada entre médico e paciente.</p>
+<p class="sub"><b>Vida é movimento.</b> Levamos métricas de vitalidade e performance do alto rendimento para o cuidado integral 360° de qualquer pessoa, em uma linha do tempo única, compartilhada entre médico e paciente. Uma só plataforma, com dois lados conectados.</p>
+<div class="sides">
+<article class="side"><p class="sl">Para o profissional de saúde</p><h3>Todas as métricas do paciente, integrais e organizadas.</h3><ul>
+<li>Coleta completa em um só fluxo: questionário pré-consulta, anamnese, avaliações, exames e testes.</li>
+<li>Tudo organizado pelos quatro elementos, em uma linha do tempo que não perde nada.</li>
+<li>Decisões com o histórico à vista e sem repetir perguntas já respondidas.</li>
+<li>Adesão e resultados do paciente acompanhados entre uma consulta e outra.</li></ul></article>
+<article class="side pt"><p class="sl">Para o paciente</p><h3>Autonomia sobre a própria saúde.</h3><ul>
+<li>Todas as suas métricas de saúde em um só lugar, sempre à mão.</li>
+<li>As recomendações médicas viram metas e rotinas claras para o dia a dia.</li>
+<li>Lembretes e acompanhamento dos hábitos de saúde e estilo de vida.</li>
+<li>A própria evolução visível, com os dados dos seus dispositivos.</li></ul></article>
+</div>
+<div class="cyc" aria-label="O ciclo que conecta médico e paciente"><p class="cyt">O ciclo que conecta os dois lados</p><ol>
+<li><b>O médico recomenda</b><span>Prescrição individualizada a partir das métricas.</span></li>
+<li><b>O paciente vive e registra</b><span>Rotinas, hábitos e dados de dispositivos no dia a dia.</span></li>
+<li><b>A plataforma mede e devolve</b><span>Adesão e resultados voltam para ajustar o próximo passo.</span></li></ol></div>
+<p class="tlt">Passado, presente e futuro na mesma linha do tempo</p>
 <div class="tl">
 <div><b>Passado</b><h3>A sua história, conectada.</h3><p>Histórico clínico, exames, lesões e trajetória de movimento reunidos em um só lugar, sem dados perdidos ou perguntas repetidas.</p></div>
 <div><b>Presente</b><h3>Visão 360° pelos quatro elementos.</h3><p>Avaliação objetiva de segurança clínica, composição corporal, metabolismo, regulação e métricas reais de vitalidade e performance.</p></div>
