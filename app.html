@@ -102,6 +102,42 @@ nav a[aria-current]{color:var(--ink);border-color:var(--red)}
 .pfg>summary{font-size:14px;color:var(--tl)}.pfg .hemo{margin-top:8px}
 .fl{list-style:none;padding:0;margin:8px 0 0}.fl li{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--pl);padding:8px 0;overflow-wrap:anywhere}
 </style>
+<style>
+#ent{position:fixed;inset:0;z-index:60;background:var(--bg);overflow:auto;display:flex;align-items:center;justify-content:center;padding:32px 20px}
+#ent[hidden]{display:none}
+.en{width:min(760px,100%);text-align:center}
+.en .logo{width:76px;height:76px;margin:0 auto 18px;display:block}
+.en .wm2{font:500 15px/1 "Jost",sans-serif;letter-spacing:.32em;color:var(--ink)}.en .wm2 i{display:block;font-style:normal;color:var(--or);font-size:11px;letter-spacing:.38em;margin-top:8px}
+.en h2{font-weight:300;font-size:clamp(26px,4vw,34px);margin:38px 0 8px;text-wrap:balance}
+.en>p{color:var(--mut);margin:0 auto;max-width:44ch}
+.eg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:34px;text-align:left}
+.ec{background:var(--paper);border:1px solid var(--grid);border-radius:14px;padding:26px 24px 22px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s}
+.ec:hover,.ec:focus-within{border-color:var(--or)}
+.ec small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--or);font-weight:500}
+.ec b{font-weight:400;font-size:22px}.ec p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.ec .eb{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.ec .eb button{flex:1 1 auto;border-radius:22px}
+.en .ft{font-size:13px;color:var(--mut);margin-top:30px}
+.tp{position:fixed;right:14px;bottom:14px;z-index:30;border-radius:22px;font-size:14px;padding:8px 16px;background:var(--paper)}
+#v-pac{padding-block:26px 60px}
+#v-pac .ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 18px}
+#v-pac h2{font-weight:300;font-size:clamp(28px,4.5vw,38px)}
+#v-pac .pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:26px;align-items:start}
+.pk{background:var(--paper);border:1px solid var(--grid);border-radius:14px;padding:24px}
+.pk>small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--or);font-weight:500;margin-bottom:10px}
+.pk h3{font-weight:400;font-size:20px;margin:0 0 8px}.pk p{margin:0 0 12px}.pk .m{color:var(--mut)}
+.pk ol{padding-left:20px}.pk li{margin-bottom:8px}
+.pk .pr{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--grid);padding-block:12px}.pk .pr span{color:var(--mut);font-size:14px;text-align:right}
+.pk .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:8px;vertical-align:1px}
+.pk .dot.w{background:var(--or)}
+.pk button[disabled]{opacity:.55;cursor:not-allowed}
+body.pv header .top{display:none}body.pv #v-pac{padding-top:30px}.pk .dot{flex:none;aspect-ratio:1/1;min-width:8px}@media(max-width:700px){body:has(#tp:not([hidden])){padding-bottom:64px}}
+</style>
+<div id="ent" role="dialog" aria-modal="true" aria-labelledby="entt"><div class="en"><svg class="logo" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M14.9 34.6A51.8 51.8 0 0 0 24.1 95.9M96.4 23.2A51.8 51.8 0 0 1 104.2 86.3" stroke="#ED8132" stroke-opacity=".45" stroke-width="1.8"/><g stroke="#A8A8A8" stroke-width="1.3"><rect x="36.7" y="36.7" width="46.6" height="46.6"/><rect x="44" y="44" width="32" height="32"/><rect x="52.1" y="52.1" width="15.8" height="15.8"/><path d="M36.7 36.7L83.3 83.3M83.3 36.7L36.7 83.3"/></g><circle cx="60" cy="60" r="44" stroke="#ED8132" stroke-width="3.4"/><path d="M36.2 84.4V35L60 60L83.8 35V84.4" stroke="#ED8132" stroke-width="3.8" stroke-linejoin="round"/><circle cx="60" cy="60" r="5.3" stroke="#ED8132" stroke-width="1.4"/></g><circle cx="60" cy="60" r="2.4" fill="#ED8132"/><circle cx="91.5" cy="28.5" r="5" fill="#ED8132"/><circle cx="28.5" cy="91.3" r="5" fill="#ED8132"/></svg><div class="wm2">METRICS<i>SPORT MED</i></div>
+<h2 id="entt">Como você quer entrar?</h2><p>Escolha o seu lado da plataforma. O paciente está no centro; o médico orienta e acompanha.</p>
+<div class="eg"><div class="ec"><small>Profissional</small><b>Sou médico</b><p>Prontuário, pré-atendimento, anamnese e acompanhamento dos seus pacientes.</p><div class="eb"><button type="button" class="pri" data-en="med">Entrar como médico</button></div></div>
+<div class="ec"><small>Paciente</small><b>Sou paciente</b><p>Questionário antes da consulta, suas orientações e quem pode ver os seus dados.</p><div class="eb"><button type="button" class="pri" data-en="m">Marcos (retorno)</button><button type="button" data-en="h">Helena (1ª consulta)</button></div></div></div>
+<p class="ft">Demonstração com pacientes fictícios. Nesta versão não há login nem senha.</p></div></div>
+<button type="button" class="tp" id="tp" hidden>Trocar perfil</button>
 <div id="pqo" class="pq" hidden role="dialog" aria-modal="true" aria-labelledby="pqt"></div>
 <main>
 <style>
@@ -179,7 +215,7 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weig
 <div class="intk" id="intk"></div><div class="els" id="els" role="tablist" aria-label="Elementos"></div><div id="vb" hidden><button type="button" id="vbb" class="vbb"></button></div><div class="modo" hidden><button type="button" id="mj">Pré-atendimento</button><button type="button" id="mc">Anamnese clínica</button><button type="button" id="ml">Estilo de vida</button></div><div id="salvo" role="status"></div><div id="hub" class="an"></div><div id="lj-m" class="an lv" hidden></div><div id="lj-h" class="an lv" hidden></div><div id="lv-m" class="an lv" hidden></div><div id="lv-h" class="an lv" hidden></div><div id="reg-m" class="an"></div><div id="reg-h" class="an" hidden></div>
 <div class="an" style="margin-top:34px"><details><summary>Adicionar documento ou evento avulso</summary><form id="novo" style="margin-block:8px 18px"><div id="n-dt"></div><label>Tipo<select id="n-tipo"></select></label><label>O que aconteceu<input id="n-tit" maxlength="90" value="Check-up da empresa" required></label><label>Origem<select id="n-conf"><option value="r">Relatado pelo paciente</option><option value="i">Extraído por IA, a conferir</option><option value="m">Medido ou documentado</option></select></label><p class="err" id="n-err" role="alert"></p><button class="pri">Adicionar ao histórico</button></form></details>
 <details><summary>Trilha de alterações</summary><p class="m">As alterações valem só enquanto esta página estiver aberta.</p><ul id="log"></ul></details></div></div></section>
-</main>
+</main><section id="v-pac" hidden><div class="w" id="pv"></div></section>
 
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),br=n=>String(n).replace('.',',');
@@ -902,6 +938,20 @@ $('novo').onsubmit=v=>{v.preventDefault();const n=$('n-tit').value.trim(),t=$('n
 const route=()=>{const h='registro';document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!='v-'+h);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(h=='passado')draw();if(h=='presente')sum()};
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
 ret('m');first();life('m');life('h');pac('m');setY(2026,'e16');fut();route();const ro=new ResizeObserver(draw);ro.observe($('chart'));
+// entrada de demonstração: médico ou paciente
+{let pk=null;
+const pvr=()=>{if(!pk)return;const p=P[pk],fn=p.n.split(' ')[0],q=p.pq,lib=pk=='m'&&ok;
+$('pv').innerHTML=`<div class="ph"><h2>Olá, ${esc(fn)}</h2><p class="m">Área do paciente · demonstração</p></div>
+<div class="pg"><div class="pk"><small>Antes da consulta</small><h3>${q?'Questionário respondido':'Questionário pré-consulta'}</h3><p class="m">${q?`<span class="dot"></span>Recebido em ${esc(q.at)}. Se algo mudou, você pode revisar as respostas.`:'<span class="dot w"></span>Leva cerca de 10 minutos. Suas respostas chegam ao médico antes do atendimento.'}</p><button type="button" class="pri" data-pq>${q?'Revisar respostas':'Responder agora'}</button></div>
+<div class="pk"><small>Suas orientações</small>${lib?`<div>${$('pmsg').innerHTML}</div>`:`<h3>Em preparação</h3><p class="m">Seu médico ainda está preparando o seu plano. Ele aparece aqui assim que for liberado.</p>`}</div>
+<div class="pk"><small>Quem vê os seus dados</small><h3>Profissionais com acesso</h3><div class="pr"><b>Médico do exercício e do esporte</b><span><span class="dot"></span>Acesso completo</span></div><p class="m" style="margin-top:12px">Em breve você poderá convidar nutricionista, fisioterapeuta e outros profissionais, e decidir o que cada um vê e por quanto tempo.</p><button type="button" disabled>Convidar profissional</button></div></div>`;
+$('pv').querySelector('[data-pq]').onclick=()=>pqopen(pk,'link')};
+const entra=v=>{$('ent').hidden=true;$('tp').hidden=false;document.body.style.overflow='';if(v=='med'){pk=null;document.body.classList.remove('pv');$('v-pac').hidden=true;document.querySelector('main').hidden=false;scrollTo(0,0);return}
+pk=v;if(cp!=v){$('pac').value=v;pac(v)}document.body.classList.add('pv');document.querySelector('main').hidden=true;$('v-pac').hidden=false;pvr();scrollTo(0,0)};
+$('ent').addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b)entra(b.dataset.en)});
+$('tp').onclick=()=>{$('ent').hidden=false;$('tp').hidden=true;document.body.style.overflow='hidden';$('ent').querySelector('button').focus()};
+new MutationObserver(()=>{if(pk&&$('pqo').hidden)pvr()}).observe($('pqo'),{attributes:true,attributeFilter:['hidden']});
+document.body.style.overflow='hidden'}
 // modelo lista no lado do médico: grupos de opção única viram lista de seleção; respondido fica com contorno laranja
 {const VAZ=['','Selecione','Não informado','Não avaliado','Não avaliada'];
 const mark=()=>document.querySelectorAll('main select, #app select, form select').forEach(x=>{if(x.closest('#pqo'))return;const t=x.selectedOptions[0]?.textContent.trim()||'';x.classList.toggle('ans',(x.classList.contains('rsel')?x.selectedIndex>0:!!x.value)&&!VAZ.includes(t))});
